@@ -1,4 +1,4 @@
-Welcome to the github-wiki-test wiki!
+Welcome to the github-wiki-test wiki! This a test page for https://github-wiki-see.page and things may be broken.
 
 [link test](../wiki/link_test)
 
